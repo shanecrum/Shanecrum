@@ -1,0 +1,40 @@
+// Pictures for each project type, shown on the New Project page and the home list.
+// Drawn illustrations in assets/projects/ (400 x 400 PNG, named after the template id).
+
+import { ImageSourcePropType } from 'react-native';
+
+export const PROJECT_IMAGES: Record<string, ImageSourcePropType> = {
+  'deck': require('../../assets/projects/deck.png'),
+  'fence': require('../../assets/projects/fence.png'),
+  'shed': require('../../assets/projects/shed.png'),
+  'garden-bed': require('../../assets/projects/garden-bed.png'),
+  'tile-floor': require('../../assets/projects/tile-floor.png'),
+  'drywall-patch': require('../../assets/projects/drywall-patch.png'),
+  'paint-room': require('../../assets/projects/paint-room.png'),
+  'vinyl-plank': require('../../assets/projects/vinyl-plank.png'),
+  'bath-fan': require('../../assets/projects/bath-fan.png'),
+  'leaky-faucet': require('../../assets/projects/leaky-faucet.png'),
+  'sink-faucet': require('../../assets/projects/sink-faucet.png'),
+  'reseed-lawn': require('../../assets/projects/reseed-lawn.png'),
+  'concrete-repair': require('../../assets/projects/concrete-repair.png'),
+  'concrete-overlay': require('../../assets/projects/concrete-overlay.png'),
+  'screen-door': require('../../assets/projects/screen-door.png'),
+  'dishwasher': require('../../assets/projects/dishwasher.png'),
+  'front-door': require('../../assets/projects/front-door.png'),
+  'new-window': require('../../assets/projects/new-window.png'),
+  'backsplash-caulk': require('../../assets/projects/backsplash-caulk.png'),
+  'gate': require('../../assets/projects/gate.png'),
+  'outlet-switch': require('../../assets/projects/outlet-switch.png'),
+  'ceiling-fan': require('../../assets/projects/ceiling-fan.png'),
+  'toilet': require('../../assets/projects/toilet.png'),
+  'light-fixture': require('../../assets/projects/light-fixture.png'),
+  'disposal': require('../../assets/projects/disposal.png'),
+  'backsplash-tile': require('../../assets/projects/backsplash-tile.png'),
+  'regrout-tub': require('../../assets/projects/regrout-tub.png'),
+  'baseboard': require('../../assets/projects/baseboard.png'),
+  'shelves': require('../../assets/projects/shelves.png'),
+  'gutters': require('../../assets/projects/gutters.png'),
+  'weatherstrip': require('../../assets/projects/weatherstrip.png'),
+  'pavers': require('../../assets/projects/pavers.png'),
+  'blank': require('../../assets/projects/blank.png'),
+};
